@@ -1,0 +1,590 @@
+2026-07-30T21:50:09.849777Z  INFO herdr::platform::macos: raised server file descriptor soft limit previous=2560 target=8192
+2026-07-30T21:50:09.850871Z  INFO herdr::api::server: api server listening path=/Users/laurentlefebvedevivy/.config/herdr/herdr.sock
+2026-07-30T21:50:09.851639Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-07-30T21:50:09.879884Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-30T21:50:09.887043Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-07-30T21:50:09.890182Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=31601
+2026-07-30T21:50:09.890568Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w1" pane_id=1
+2026-07-30T21:50:09.890581Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-07-30T21:50:09.890604Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-30T21:50:09.890638Z  INFO herdr::server::headless: created startup workspace cwd=/Users/laurentlefebvedevivy/projects/dotfiles
+2026-07-30T21:50:09.890823Z  INFO herdr::server::headless: client protocol socket listening path=/Users/laurentlefebvedevivy/.config/herdr/herdr-client.sock
+2026-07-30T21:50:09.890859Z  INFO herdr::server::headless: herdr server started api_socket=/Users/laurentlefebvedevivy/.config/herdr/herdr.sock client_socket=/Users/laurentlefebvedevivy/.config/herdr/herdr-client.sock
+2026-07-30T21:50:09.891245Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=31568
+2026-07-30T21:50:10.149058Z  INFO herdr::server::headless: client connected client_id=2 cols=107 rows=31 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-30T21:50:14.898395Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-07-30T21:52:09.522354Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T21:53:00.018570Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=30 cols=81 scrollback_limit_bytes=10000000
+2026-07-30T21:53:00.024889Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=32304
+2026-07-30T21:53:00.025268Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-30T21:53:00.025403Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-30T21:53:04.845768Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-30T21:53:05.532796Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-30T21:53:10.536651Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-07-30T21:53:35.906422Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=30 cols=81 scrollback_limit_bytes=10000000
+2026-07-30T21:53:35.913587Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=32477
+2026-07-30T21:53:35.913981Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-30T21:53:40.923515Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-07-30T21:53:51.433570Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=30 cols=41 scrollback_limit_bytes=10000000
+2026-07-30T21:53:51.440195Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=32606
+2026-07-30T21:53:51.440513Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-30T21:53:56.447329Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-07-30T21:54:28.060520Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-30T21:54:31.889323Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-30T21:54:32.449469Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-30T21:54:34.039962Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-30T21:54:34.827425Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-30T21:54:39.831269Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-07-30T21:54:40.090322Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T21:54:40.475856Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T21:54:40.546636Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T21:55:28.695736Z  INFO herdr::server::headless: client detach requested via keybind client_id=2
+2026-07-30T21:55:28.698403Z  INFO herdr::server::headless: client disconnected client_id=2
+2026-07-30T21:57:56.714550Z  INFO herdr::server::headless: client connected client_id=4 cols=107 rows=31 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-30T21:58:03.998842Z  INFO herdr::server::headless: client detach requested via keybind client_id=4
+2026-07-30T21:58:04.000354Z  INFO herdr::server::headless: client disconnected client_id=4
+2026-07-30T21:59:34.316977Z  INFO herdr::server::headless: client connected client_id=6 cols=107 rows=31 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-30T21:59:38.905313Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-07-30T21:59:38.929289Z  INFO herdr::pane: pane session terminated pane=3 pid=32477 signal=Hangup
+2026-07-30T21:59:38.930766Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 1, signal: None }"
+2026-07-30T21:59:38.951122Z  INFO herdr::pane: pane session terminated pane=4 pid=32606 signal=Hangup
+2026-07-30T21:59:38.952720Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-07-30T21:59:38.977052Z  INFO herdr::pane: pane session terminated pane=2 pid=32304 signal=Hangup
+2026-07-30T21:59:38.977552Z  WARN herdr::app::actions: PaneDied for unknown pane pane=3
+2026-07-30T21:59:38.977574Z  WARN herdr::app::actions: PaneDied for unknown pane pane=4
+2026-07-30T21:59:38.977587Z  WARN herdr::app::actions: PaneDied for unknown pane pane=2
+2026-07-30T21:59:43.982041Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-07-30T22:00:06.350039Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T22:00:26.021793Z  INFO herdr::logging: workspace closed event="workspace.close" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-07-30T22:00:26.024110Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
+2026-07-30T22:00:26.047912Z  INFO herdr::pane: pane session terminated pane=1 pid=31601 signal=Hangup
+2026-07-30T22:00:26.048620Z  WARN herdr::app::actions: PaneDied for unknown pane pane=1
+2026-07-30T22:00:26.048796Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=5 rows=30 cols=81 scrollback_limit_bytes=10000000
+2026-07-30T22:00:26.057108Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=5 pid=36399
+2026-07-30T22:00:26.057601Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w2" pane_id=5
+2026-07-30T22:00:26.057634Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-07-30T22:00:26.057801Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-07-30T22:00:31.063568Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-07-30T22:00:39.348195Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T22:00:49.941682Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=6 rows=30 cols=81 scrollback_limit_bytes=10000000
+2026-07-30T22:00:49.948924Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=6 pid=36542
+2026-07-30T22:00:49.949410Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-07-30T22:00:52.674260Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-07-30T22:00:57.682731Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-07-30T22:01:02.936292Z  INFO herdr::pane: agent changed pane=5 previous_agent=None agent=Some(Claude) process=claude pgid=Some(36673)
+2026-07-30T22:08:11.378909Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T22:08:14.809338Z  INFO herdr::pane: agent changed pane=5 previous_agent=Some(Claude) agent=None pgid=Some(36399)
+2026-07-30T22:08:20.354993Z  INFO herdr::pane: agent changed pane=5 previous_agent=None agent=Some(Claude) process=claude pgid=Some(38040)
+2026-07-30T22:10:49.732318Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T22:10:55.032709Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T22:11:03.825986Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T22:11:04.000619Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T22:11:33.107206Z  INFO herdr::server::headless: client resize client_id=6 cols=125 rows=34 cell_width_px=0 cell_height_px=0
+2026-07-30T22:11:33.212258Z  INFO herdr::server::headless: client resize client_id=6 cols=151 rows=39 cell_width_px=0 cell_height_px=0
+2026-07-30T22:11:33.524090Z  INFO herdr::server::headless: client resize client_id=6 cols=150 rows=40 cell_width_px=0 cell_height_px=0
+2026-07-30T22:11:33.625553Z  INFO herdr::server::headless: client resize client_id=6 cols=150 rows=41 cell_width_px=0 cell_height_px=0
+2026-07-30T22:11:33.730621Z  INFO herdr::server::headless: client resize client_id=6 cols=150 rows=42 cell_width_px=0 cell_height_px=0
+2026-07-30T22:13:22.475812Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T22:13:23.524839Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T22:13:23.703107Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T22:13:26.192043Z  INFO herdr::pane: agent changed pane=5 previous_agent=Some(Claude) agent=None pgid=Some(36399)
+2026-07-30T22:13:34.765114Z  INFO herdr::pane: agent changed pane=5 previous_agent=None agent=Some(Claude) process=claude pgid=Some(39175)
+2026-07-30T22:13:45.032582Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T22:14:03.169974Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-07-30T22:14:04.980294Z  INFO herdr::pane: agent changed pane=6 previous_agent=None agent=Some(Claude) process=claude pgid=Some(39334)
+2026-07-30T22:14:08.175345Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-07-30T22:14:15.019697Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-07-30T22:14:20.028494Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-07-30T22:14:21.824979Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-07-30T22:14:24.121583Z  INFO herdr::pane: agent changed pane=6 previous_agent=Some(Claude) agent=None pgid=Some(36542)
+2026-07-30T22:14:26.830005Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-07-30T22:14:29.667902Z  INFO herdr::pane: agent changed pane=6 previous_agent=None agent=Some(Claude) process=claude pgid=Some(39509)
+2026-07-30T22:14:40.317329Z  INFO herdr::pane: agent changed pane=6 previous_agent=Some(Claude) agent=None pgid=Some(36542)
+2026-07-30T22:14:40.465615Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-07-30T22:14:45.470656Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-07-30T22:14:55.903601Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-30T22:20:09.897542Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-30T22:50:09.907994Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-30T23:20:09.939304Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-31T16:59:17.825092Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-31T21:52:37.867454Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-31T22:22:37.935742Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-31T23:07:47.355497Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-01T06:48:41.258199Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-01T14:11:34.766454Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-01T22:48:03.078340Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-02T05:03:42.309844Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-02T07:32:22.928310Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-02T08:02:22.956872Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-02T08:32:23.028723Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-02T12:05:34.174664Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-02T19:11:40.187528Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-02T19:29:19.832473Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-08-02T19:29:20.471577Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-08-02T19:29:22.509524Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-08-02T19:29:23.642891Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-08-02T19:29:27.636356Z  INFO herdr::pane: agent changed pane=5 previous_agent=Some(Claude) agent=None pgid=Some(36399)
+2026-08-02T19:29:28.650295Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-02T19:29:29.022762Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=5 status="ExitStatus { code: 0, signal: None }"
+2026-08-02T19:29:29.022889Z  INFO herdr::pane: pane session terminated pane=5 pid=36399 signal=Hangup
+2026-08-02T19:29:31.500663Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=6 status="ExitStatus { code: 0, signal: None }"
+2026-08-02T19:29:31.500789Z  INFO herdr::pane: pane session terminated pane=6 pid=36542 signal=Hangup
+2026-08-02T19:29:31.500861Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=7 rows=41 cols=124 scrollback_limit_bytes=10000000
+2026-08-02T19:29:31.504917Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=7 pid=33879
+2026-08-02T19:29:31.505249Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w3" pane_id=7
+2026-08-02T19:29:31.505257Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w3"
+2026-08-02T19:29:31.505306Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-08-02T19:29:32.571275Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=7 status="ExitStatus { code: 0, signal: None }"
+2026-08-02T19:29:32.571410Z  INFO herdr::pane: pane session terminated pane=7 pid=33879 signal=Hangup
+2026-08-02T19:29:32.571474Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=8 rows=41 cols=124 scrollback_limit_bytes=10000000
+2026-08-02T19:29:32.573979Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=8 pid=33942
+2026-08-02T19:29:32.574121Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w4" pane_id=8
+2026-08-02T19:29:32.574128Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w4"
+2026-08-02T19:29:32.574172Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t1"
+2026-08-02T19:29:37.581633Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-02T19:29:48.743883Z  INFO herdr::logging: workspace closed event="workspace.close" subsystem="workspace" outcome="ok" workspace_id="w4"
+2026-08-02T19:29:48.745296Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=8 status="ExitStatus { code: 1, signal: None }"
+2026-08-02T19:29:48.797133Z  INFO herdr::pane: pane session terminated pane=8 pid=33942 signal=Hangup
+2026-08-02T19:29:48.798619Z  WARN herdr::app::actions: PaneDied for unknown pane pane=8
+2026-08-02T19:29:48.798714Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=9 rows=41 cols=124 scrollback_limit_bytes=10000000
+2026-08-02T19:29:48.803546Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=9 pid=34053
+2026-08-02T19:29:48.803704Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w5" pane_id=9
+2026-08-02T19:29:48.803714Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w5"
+2026-08-02T19:29:48.803771Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-08-02T19:29:52.603587Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=10 rows=41 cols=124 scrollback_limit_bytes=10000000
+2026-08-02T19:29:52.609647Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=10 pid=34131
+2026-08-02T19:29:52.609824Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-08-02T19:29:57.613507Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-02T19:30:04.842042Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=10 status="ExitStatus { code: 0, signal: None }"
+2026-08-02T19:30:04.842207Z  INFO herdr::pane: pane session terminated pane=10 pid=34131 signal=Hangup
+2026-08-02T19:30:08.724338Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=9 status="ExitStatus { code: 127, signal: None }"
+2026-08-02T19:30:08.724472Z  INFO herdr::pane: pane session terminated pane=9 pid=34053 signal=Hangup
+2026-08-02T19:30:08.724538Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=11 rows=41 cols=124 scrollback_limit_bytes=10000000
+2026-08-02T19:30:08.727004Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=11 pid=34262
+2026-08-02T19:30:08.727132Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w6" pane_id=11
+2026-08-02T19:30:08.727152Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w6"
+2026-08-02T19:30:08.727194Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-02T19:30:13.740442Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-02T19:30:19.922342Z  INFO herdr::server::headless: client detach requested via keybind client_id=6
+2026-08-02T19:30:19.928053Z  INFO herdr::server::headless: client disconnected client_id=6
+2026-08-02T19:41:40.223578Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-02T20:11:40.246224Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-02T20:41:40.239197Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-02T21:11:40.242222Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-02T21:41:40.271417Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-02T22:11:40.249037Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T00:22:10.355853Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T12:38:21.331317Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T13:08:21.446183Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T14:07:04.427522Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T14:37:04.473908Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T15:07:04.434357Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T15:37:04.519986Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T16:33:24.273064Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T17:03:24.252617Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T17:33:24.264921Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T20:39:01.218566Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T21:09:01.249829Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T21:39:01.265017Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T22:09:01.248816Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-03T22:39:01.318076Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-04T00:59:42.048632Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-04T00:59:42.142643Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.8.0"
+2026-08-04T00:59:42.216176Z  INFO herdr::update: auto-update check: v0.8.0 available through Homebrew, waiting for explicit install
+2026-08-04T21:26:29.702284Z  INFO herdr::server::headless: client connected client_id=8 cols=152 rows=41 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-04T21:26:41.655365Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=12 rows=40 cols=126 scrollback_limit_bytes=10000000
+2026-08-04T21:26:41.663233Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=12 pid=14559
+2026-08-04T21:26:41.663804Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:26:41.664118Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:26:44.168460Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:26:44.888755Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:26:45.985150Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w6"
+2026-08-04T21:26:45.985367Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:26:45.985509Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:26:48.157318Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:26:53.166635Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:27:03.995048Z  INFO herdr::pane: agent changed pane=11 previous_agent=None agent=Some(Claude) process=claude pgid=Some(14672)
+2026-08-04T21:27:15.968145Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:27:20.972138Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:27:28.184127Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:27:33.187408Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:29:10.337083Z  INFO herdr::pane: agent changed pane=11 previous_agent=Some(Claude) agent=None pgid=Some(34262)
+2026-08-04T21:29:32.981294Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:29:37.988851Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:31:00.647070Z  INFO herdr::server::headless: client resize client_id=8 cols=154 rows=42 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:00.749136Z  INFO herdr::server::headless: client resize client_id=8 cols=166 rows=50 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:00.850291Z  INFO herdr::server::headless: client resize client_id=8 cols=170 rows=51 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:00.951771Z  INFO herdr::server::headless: client resize client_id=8 cols=178 rows=52 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:01.159614Z  INFO herdr::server::headless: client resize client_id=8 cols=181 rows=53 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:01.260809Z  INFO herdr::server::headless: client resize client_id=8 cols=182 rows=54 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:02.084386Z  INFO herdr::server::headless: client resize client_id=8 cols=184 rows=54 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:04.967166Z  INFO herdr::server::headless: client resize client_id=8 cols=184 rows=59 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:05.070774Z  INFO herdr::server::headless: client resize client_id=8 cols=185 rows=66 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:05.171416Z  INFO herdr::server::headless: client resize client_id=8 cols=183 rows=71 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:05.276714Z  INFO herdr::server::headless: client resize client_id=8 cols=183 rows=75 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:05.380347Z  INFO herdr::server::headless: client resize client_id=8 cols=181 rows=78 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:05.480589Z  INFO herdr::server::headless: client resize client_id=8 cols=181 rows=79 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:05.582307Z  INFO herdr::server::headless: client resize client_id=8 cols=182 rows=79 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:05.682888Z  INFO herdr::server::headless: client resize client_id=8 cols=183 rows=80 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:05.997444Z  INFO herdr::server::headless: client resize client_id=8 cols=184 rows=80 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:06.102644Z  INFO herdr::server::headless: client resize client_id=8 cols=185 rows=80 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:06.307114Z  INFO herdr::server::headless: client resize client_id=8 cols=185 rows=81 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:08.274517Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:31:13.287071Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:31:14.216549Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=13 rows=80 cols=159 scrollback_limit_bytes=10000000
+2026-08-04T21:31:14.222727Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=13 pid=15503
+2026-08-04T21:31:14.223366Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:31:19.228671Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:31:19.836743Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:31:24.555915Z  INFO herdr::server::headless: client resize client_id=8 cols=195 rows=81 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:24.656012Z  INFO herdr::server::headless: client resize client_id=8 cols=196 rows=81 cell_width_px=0 cell_height_px=0
+2026-08-04T21:31:24.840745Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:31:42.697200Z  INFO herdr::pane: agent changed pane=11 previous_agent=None agent=Some(Claude) process=claude pgid=Some(15648)
+2026-08-04T21:31:43.771473Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:31:46.541903Z  INFO herdr::pane: agent changed pane=13 previous_agent=None agent=Some(Claude) process=claude pgid=Some(15681)
+2026-08-04T21:31:48.778894Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:33:57.041372Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:34:02.060910Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:34:30.661383Z  INFO herdr::pane: agent changed pane=11 previous_agent=Some(Claude) agent=None pgid=Some(34262)
+2026-08-04T21:34:52.357874Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:34:52.792141Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:34:57.810790Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:36:07.199749Z  INFO herdr::app::actions: copied selection to clipboard
+2026-08-04T21:36:32.968538Z  INFO herdr::app::actions: copied selection to clipboard
+2026-08-04T21:37:08.512381Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:37:13.280445Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:37:18.286826Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:38:11.486980Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:38:16.496295Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:38:20.303068Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:38:25.310326Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:38:33.743053Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=14 rows=80 cols=85 scrollback_limit_bytes=10000000
+2026-08-04T21:38:33.749839Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=14 pid=16157
+2026-08-04T21:38:33.750209Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:38:37.527874Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=14 status="ExitStatus { code: 0, signal: None }"
+2026-08-04T21:38:37.528188Z  INFO herdr::pane: pane session terminated pane=14 pid=16157 signal=Hangup
+2026-08-04T21:38:39.594310Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:38:39.917623Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:38:44.185620Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:38:46.350538Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:38:47.629889Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:38:50.926468Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:38:55.929791Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:39:27.587311Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:39:27.615546Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:39:32.624172Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:42:12.116034Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:43:49.087972Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:43:55.614193Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:43:55.990531Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:43:56.814145Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:44:34.044551Z  INFO herdr::app::actions: copied selection to clipboard
+2026-08-04T21:44:36.084620Z  INFO herdr::app::actions: copied selection to clipboard
+2026-08-04T21:44:44.005478Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-08-04T21:44:46.818258Z  INFO herdr::app::actions: copied selection to clipboard
+2026-08-04T21:44:58.517856Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:44:58.940922Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:45:31.997713Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=15 rows=80 cols=170 scrollback_limit_bytes=10000000
+2026-08-04T21:45:32.005031Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=15 pid=16501
+2026-08-04T21:45:32.005262Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:45:32.005417Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:45:34.054021Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:45:35.269373Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:45:40.277036Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:45:57.805318Z  INFO herdr::pane: agent changed pane=15 previous_agent=None agent=Some(Claude) process=claude pgid=Some(16625)
+2026-08-04T21:46:01.757875Z  INFO herdr::pane: agent changed pane=15 previous_agent=Some(Claude) agent=None pgid=Some(16501)
+2026-08-04T21:46:04.789752Z  INFO herdr::pane: agent changed pane=15 previous_agent=None agent=Some(Claude) process=claude pgid=Some(16671)
+2026-08-04T21:46:13.009160Z  INFO herdr::pane: agent changed pane=15 previous_agent=Some(Claude) agent=None pgid=Some(16501)
+2026-08-04T21:46:15.282179Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=16 rows=80 cols=170 scrollback_limit_bytes=10000000
+2026-08-04T21:46:15.288856Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=16 pid=16718
+2026-08-04T21:46:15.289522Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:46:18.863293Z  INFO herdr::pane: agent changed pane=16 previous_agent=None agent=Some(Claude) process=claude pgid=Some(16807)
+2026-08-04T21:46:20.295528Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:46:22.349625Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:46:27.047549Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:46:32.051412Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:46:35.204572Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:46:37.207982Z  INFO herdr::pane: agent changed pane=15 previous_agent=None agent=Some(Claude) process=claude pgid=Some(16900)
+2026-08-04T21:46:40.208007Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:46:42.923289Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:46:47.229226Z  INFO herdr::pane: agent changed pane=15 previous_agent=Some(Claude) agent=None pgid=Some(16501)
+2026-08-04T21:47:08.696651Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:47:13.706084Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:47:19.979391Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:49:33.879607Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:49:37.003156Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:49:42.010259Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:49:49.312724Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:49:50.667741Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:49:51.804993Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:49:55.296296Z  INFO herdr::pane: agent changed pane=15 previous_agent=None agent=Some(Claude) process=claude pgid=Some(17196)
+2026-08-04T21:49:56.808938Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:50:26.701497Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:50:29.781865Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:50:31.711744Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:51:15.906947Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:51:20.915173Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:51:21.142065Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:51:26.148331Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:51:43.125052Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:51:49.022254Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:51:50.617400Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:52:04.349911Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:52:07.162185Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:53:00.409226Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:53:05.416621Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:53:09.205176Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:53:14.210453Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:55:30.051344Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:55:35.061185Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:55:47.466143Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:55:52.471775Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:56:14.974145Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:56:17.168784Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:56:57.001221Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:56:59.476121Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:57:00.717870Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:57:01.920369Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:57:06.924851Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:57:34.512006Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:57:39.520488Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:57:47.226491Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:58:12.804928Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:58:24.903236Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:58:29.908018Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:58:34.929641Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=17 rows=80 cols=170 scrollback_limit_bytes=10000000
+2026-08-04T21:58:34.936725Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=17 pid=18304
+2026-08-04T21:58:34.937587Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T21:58:39.948539Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:58:40.572951Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:58:41.620096Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T21:58:43.967580Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=17 status="ExitStatus { code: 0, signal: None }"
+2026-08-04T21:58:43.968009Z  INFO herdr::pane: pane session terminated pane=17 pid=18304 signal=Hangup
+2026-08-04T21:58:48.972778Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T21:59:14.611191Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T21:59:17.630740Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T21:59:22.635572Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:02:39.947406Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T22:02:44.951949Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:02:47.471029Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T22:02:52.475395Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:02:57.321506Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:02:59.260573Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T22:03:00.363545Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:03:05.367608Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:03:16.287760Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:03:21.292986Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:03:55.609626Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:04:00.620445Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:05:21.932399Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:05:24.712107Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:05:26.941286Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:06:00.727019Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:06:06.559373Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:06:09.688538Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:06:14.699415Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:06:46.769094Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:06:51.779269Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:07:33.081818Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:07:38.086297Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:09:01.794274Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:09:03.651376Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:09:05.129425Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:09:06.466008Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:09:06.800376Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:09:11.146872Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T22:09:15.691812Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:09:16.153626Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:09:19.042002Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:09:24.047855Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:09:24.549083Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:09:29.556421Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:10:28.729809Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:10:33.742657Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:11:15.555162Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:11:16.589780Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:11:21.596239Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:11:49.790819Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:11:54.798305Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:12:14.554254Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:12:28.507886Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:12:33.518923Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:13:30.605197Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:13:35.610117Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:13:48.097180Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:13:53.107952Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:14:19.124063Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:14:46.981238Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:14:51.989708Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:15:11.361626Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:15:16.382408Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:15:31.532881Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:15:36.542537Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:15:54.855118Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:15:59.860697Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:19:11.072880Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:19:13.267250Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:19:18.274646Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:19:30.255800Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:19:33.516935Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:19:33.672149Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:19:35.266185Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:19:44.241985Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:20:00.232324Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:20:16.000670Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T22:20:16.731945Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:20:21.756958Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:21:24.635375Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:21:28.475528Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:21:28.840082Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:21:29.649295Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:27:27.155192Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:27:32.166102Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:27:33.601928Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:27:38.611553Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:27:43.177758Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:27:48.185093Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:28:36.651796Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:28:38.986527Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T22:28:39.734948Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:28:44.744840Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:28:57.830677Z  INFO herdr::app::actions: copied selection to clipboard
+2026-08-04T22:28:59.937358Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T22:29:01.924002Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:29:05.479710Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:29:10.485616Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:30:34.928945Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=18 rows=80 cols=85 scrollback_limit_bytes=10000000
+2026-08-04T22:30:34.936028Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=18 pid=21198
+2026-08-04T22:30:34.936350Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t4"
+2026-08-04T22:30:34.936548Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t4"
+2026-08-04T22:30:39.946770Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:30:52.417452Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:30:56.938815Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-08-04T22:30:58.859877Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T22:31:01.489564Z  INFO herdr::server::headless: client detach requested via keybind client_id=8
+2026-08-04T22:31:01.495070Z  INFO herdr::server::headless: client disconnected client_id=8
+2026-08-04T22:31:03.869791Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:32:19.045059Z  INFO herdr::server::headless: client connected client_id=10 cols=189 rows=78 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-04T22:32:30.241605Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-08-04T22:32:35.252773Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:32:37.256741Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=11 status="ExitStatus { code: 127, signal: None }"
+2026-08-04T22:32:37.257334Z  INFO herdr::pane: pane session terminated pane=11 pid=34262 signal=Hangup
+2026-08-04T22:32:40.858418Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=13 status="ExitStatus { code: 0, signal: None }"
+2026-08-04T22:32:40.858848Z  INFO herdr::pane: pane session terminated pane=13 pid=15503 signal=Hangup
+2026-08-04T22:32:45.862394Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:32:47.360798Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=12 status="ExitStatus { code: 130, signal: None }"
+2026-08-04T22:32:47.361295Z  INFO herdr::pane: pane session terminated pane=12 pid=14559 signal=Hangup
+2026-08-04T22:32:52.367739Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:32:52.402461Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t4"
+2026-08-04T22:32:54.985204Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=18 status="ExitStatus { code: 127, signal: None }"
+2026-08-04T22:32:54.985839Z  INFO herdr::pane: pane session terminated pane=18 pid=21198 signal=Hangup
+2026-08-04T22:32:57.826124Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=19 rows=77 cols=82 scrollback_limit_bytes=10000000
+2026-08-04T22:32:57.834536Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=19 pid=22710
+2026-08-04T22:32:57.835155Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t5"
+2026-08-04T22:33:02.370699Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t5"
+2026-08-04T22:33:03.606032Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:33:08.612053Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:34:47.468009Z  INFO herdr::server::headless: client detach requested via keybind client_id=10
+2026-08-04T22:34:47.474887Z  INFO herdr::server::headless: client disconnected client_id=10
+2026-08-04T22:35:07.459163Z  INFO herdr::server::headless: server shutdown initiated
+2026-08-04T22:35:07.514390Z  INFO herdr::server::headless: completing server shutdown
+2026-08-04T22:35:07.515687Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:35:07.515712Z  INFO herdr::server::headless: headless server exiting
+2026-08-04T22:35:07.518079Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=15 status="ExitStatus { code: 1, signal: None }"
+2026-08-04T22:35:08.092215Z  INFO herdr::pane: pane session terminated pane=15 pid=16501 signal=Kill
+2026-08-04T22:35:08.094100Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=19 status="ExitStatus { code: 1, signal: None }"
+2026-08-04T22:35:08.118223Z  INFO herdr::pane: pane session terminated pane=19 pid=22710 signal=Hangup
+2026-08-04T22:35:08.122908Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=16 status="ExitStatus { code: 1, signal: None }"
+2026-08-04T22:35:08.692170Z  INFO herdr::pane: pane session terminated pane=16 pid=16718 signal=Kill
+2026-08-04T22:35:08.693283Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=31568
+2026-08-04T22:35:11.425823Z  INFO herdr::platform::macos: raised server file descriptor soft limit previous=2560 target=8192
+2026-08-04T22:35:11.427092Z  INFO herdr::api::server: api server listening path=/Users/laurentlefebvedevivy/.config/herdr/herdr.sock
+2026-08-04T22:35:11.429412Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-04T22:35:11.433642Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=22931
+2026-08-04T22:35:11.433863Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-04T22:35:11.436795Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=22932
+2026-08-04T22:35:11.437028Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-04T22:35:11.441341Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=22933
+2026-08-04T22:35:11.442138Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=1
+2026-08-04T22:35:11.442352Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-08-04T22:35:11.480205Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-04T22:35:11.487748Z  INFO herdr::server::headless: restored session already has workspaces; ignoring startup cwd cwd=/Users/laurentlefebvedevivy
+2026-08-04T22:35:11.487930Z  INFO herdr::server::headless: client protocol socket listening path=/Users/laurentlefebvedevivy/.config/herdr/herdr-client.sock
+2026-08-04T22:35:11.487951Z  INFO herdr::server::headless: herdr server started api_socket=/Users/laurentlefebvedevivy/.config/herdr/herdr.sock client_socket=/Users/laurentlefebvedevivy/.config/herdr/herdr-client.sock
+2026-08-04T22:35:11.488703Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=22930
+2026-08-04T22:35:11.546274Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.8.0"
+2026-08-04T22:35:11.610307Z  INFO herdr::update: auto-update check: v0.8.0 available through Homebrew, waiting for explicit install
+2026-08-04T22:35:11.610765Z  INFO herdr::server::headless: client connected client_id=2 cols=189 rows=78 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-04T22:35:22.566467Z  INFO herdr::logging: integration action finished event="integration.action" subsystem="integration" outcome="ok" action="install" target="claude"
+2026-08-04T22:35:26.897796Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:35:27.574014Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:36:55.696041Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 128, signal: None }"
+2026-08-04T22:36:55.696362Z  INFO herdr::pane: pane session terminated pane=1 pid=22931 signal=Hangup
+2026-08-04T22:36:58.055405Z  INFO herdr::server::headless: client detach requested via keybind client_id=2
+2026-08-04T22:36:58.060575Z  INFO herdr::server::headless: client disconnected client_id=2
+2026-08-04T22:37:00.700654Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:37:31.788427Z  INFO herdr::server::headless: client connected client_id=4 cols=189 rows=78 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-04T22:37:36.454109Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t5"
+2026-08-04T22:37:40.032243Z  INFO herdr::pane: agent changed pane=3 previous_agent=None agent=Some(Claude) process=claude pgid=Some(23859)
+2026-08-04T22:37:44.232542Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:37:49.232210Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:37:53.391885Z  INFO herdr::app::actions: copied selection to clipboard
+2026-08-04T22:37:56.171446Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t5"
+2026-08-04T22:38:01.177064Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:38:15.871385Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=77 cols=163 scrollback_limit_bytes=10000000
+2026-08-04T22:38:15.875733Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=23964
+2026-08-04T22:38:15.875974Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t6"
+2026-08-04T22:38:20.878854Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:38:22.486143Z  INFO herdr::pane: agent changed pane=4 previous_agent=None agent=Some(Claude) process=claude pgid=Some(24059)
+2026-08-04T22:38:26.676146Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-04T22:38:27.676874Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t5"
+2026-08-04T22:38:32.682289Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:39:48.603334Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-04T22:39:53.277978Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t5"
+2026-08-04T22:39:58.284108Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:40:04.250347Z  INFO herdr::server::headless: client detach requested via keybind client_id=4
+2026-08-04T22:40:04.256436Z  INFO herdr::server::headless: client disconnected client_id=4
+2026-08-04T22:40:09.896027Z  INFO herdr::server::headless: server shutdown initiated
+2026-08-04T22:40:09.948550Z  INFO herdr::server::headless: completing server shutdown
+2026-08-04T22:40:09.949785Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:40:09.949816Z  INFO herdr::server::headless: headless server exiting
+2026-08-04T22:40:09.951416Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 1, signal: None }"
+2026-08-04T22:40:10.499982Z  INFO herdr::pane: pane session terminated pane=4 pid=23964 signal=Kill
+2026-08-04T22:40:10.501448Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-08-04T22:40:10.525824Z  INFO herdr::pane: pane session terminated pane=2 pid=22932 signal=Hangup
+2026-08-04T22:40:10.527144Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-08-04T22:40:11.084096Z  INFO herdr::pane: pane session terminated pane=3 pid=22933 signal=Kill
+2026-08-04T22:40:11.085048Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=22930
+2026-08-04T22:40:53.919309Z  INFO herdr::platform::macos: raised server file descriptor soft limit previous=2560 target=8192
+2026-08-04T22:40:53.919904Z  INFO herdr::api::server: api server listening path=/Users/laurentlefebvedevivy/.config/herdr/herdr.sock
+2026-08-04T22:40:53.920584Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-04T22:40:53.922582Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=24377
+2026-08-04T22:40:53.922834Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=1
+2026-08-04T22:40:53.922845Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-08-04T22:40:53.953534Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-04T22:40:53.958779Z  INFO herdr::server::headless: restored session already has workspaces; ignoring startup cwd cwd=/Users/laurentlefebvedevivy/projects/dotfiles
+2026-08-04T22:40:53.959014Z  INFO herdr::server::headless: client protocol socket listening path=/Users/laurentlefebvedevivy/.config/herdr/herdr-client.sock
+2026-08-04T22:40:53.959041Z  INFO herdr::server::headless: herdr server started api_socket=/Users/laurentlefebvedevivy/.config/herdr/herdr.sock client_socket=/Users/laurentlefebvedevivy/.config/herdr/herdr-client.sock
+2026-08-04T22:40:53.959100Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=24376
+2026-08-04T22:40:54.015499Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.8.0"
+2026-08-04T22:40:54.070817Z  INFO herdr::update: auto-update check: v0.8.0 available through Homebrew, waiting for explicit install
+2026-08-04T22:40:54.071115Z  INFO herdr::server::headless: client connected client_id=2 cols=156 rows=71 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-04T22:40:54.092626Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=70 cols=130 scrollback_limit_bytes=10000000
+2026-08-04T22:40:54.095093Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=24461
+2026-08-04T22:40:54.095238Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=70 cols=129 scrollback_limit_bytes=10000000
+2026-08-04T22:40:54.097319Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=24462
+2026-08-04T22:40:55.161072Z  INFO herdr::pane: agent changed pane=2 previous_agent=None agent=Some(Claude) process=claude pgid=Some(24810)
+2026-08-04T22:40:55.161072Z  INFO herdr::pane: agent changed pane=3 previous_agent=None agent=Some(Claude) process=claude pgid=Some(24809)
+2026-08-04T22:40:56.677192Z  INFO herdr::pane: agent changed pane=3 previous_agent=Some(Claude) agent=None pgid=Some(24462)
+2026-08-04T22:41:01.378298Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:41:25.230285Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t6"
+2026-08-04T22:41:30.233081Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:41:32.121988Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t5"
+2026-08-04T22:41:37.125430Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:41:39.013704Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t6"
+2026-08-04T22:41:44.023248Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:42:04.188643Z  INFO herdr::app::actions: copied selection to clipboard
+2026-08-04T22:42:05.599787Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t5"
+2026-08-04T22:42:10.605936Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:43:06.494567Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t6"
+2026-08-04T22:43:11.500001Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1

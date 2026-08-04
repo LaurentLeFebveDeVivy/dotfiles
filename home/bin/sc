@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+# Personal shortcut cheat sheet. Edit this file directly; no rebuild needed.
+
+CYAN=$'\033[0;36m'
+WHITE=$'\033[0;37m'
+BOLD=$'\033[1m'
+RESET=$'\033[0m'
+WIDTH=24
+
+section() {
+  printf "\n%b%s%b\n" "$BOLD" "$1" "$RESET"
+}
+
+line() {
+  printf "  %b%-${WIDTH}s%b%b%s%b\n" "$CYAN" "$1" "$RESET" "$WHITE" "$2" "$RESET"
+}
+
+section "Herdr"
+line "ctrl+b -> q"        "quit herdr"
+line "ctrl+b -> c"        "new tab"
+line "ctrl+b -> %"        "split pane vertically"
+line "ctrl+b -> \""       "split pane horizontally"
+line "ctrl+b -> &"        "close tab"
+line "ctrl+b -> h/j/k/l"  "focus pane left/down/up/right"
+line "ctrl+b -> 1,2,..."  "jump to tab N"
+line "ctrl+b -> w"        "workspace picker"
+line "ctrl+b -> g"        "goto: quick-jump search across tabs/panes"
+line "ctrl+b -> y"        "copy mode (v/space select, y/Enter copy, q/Esc cancel)"
+
+section "Nvim"
+line "space"              "show leader keybinds"
+line "space e"            "open file tree (Oil); press again from a file to jump back to it"
+line "space f"            "find files"
+line "space s"            "grep search"
+line "space b"            "list open buffers"
+line "space g"            "Neogit (git UI)"
+line "gd"                 "go to definition"
+line "esc"                "save file"
+line ":w"                 "save file"
+line ":q  /  ZQ"          "close without saving"
+line ":wq  /  ZZ"         "save and close"
+line "ctrl+^"             "jump back to previous buffer (e.g. back to the file tree)"
+line "v"                  "start visual selection"
+line "ctrl+a"             "select all"
+line "ctrl+c  (visual)"   "copy selection to system clipboard"
+line "ctrl+x  (visual)"   "cut selection to system clipboard"
+line "yy"                 "copy (yank) current line"
+line "p"                  "paste"
+line "u  /  ctrl+r"       "undo / redo"
+line "/pattern"           "search; n / N jump to next / previous match"
+line "{n}j  /  {n}k"      "jump n lines down / up"
+echo
