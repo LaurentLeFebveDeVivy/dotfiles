@@ -588,3 +588,49 @@
 2026-08-04T22:42:10.605936Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
 2026-08-04T22:43:06.494567Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t6"
 2026-08-04T22:43:11.500001Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-04T22:52:46.793014Z  INFO herdr::server::headless: client resize client_id=2 cols=156 rows=59 cell_width_px=0 cell_height_px=0
+2026-08-04T22:52:47.234536Z  INFO herdr::server::headless: client resize client_id=2 cols=80 rows=24 cell_width_px=0 cell_height_px=0
+2026-08-04T22:52:47.676288Z  INFO herdr::server::headless: client resize client_id=2 cols=156 rows=59 cell_width_px=0 cell_height_px=0
+2026-08-04T22:53:19.269032Z  INFO herdr::server::headless: client resize client_id=2 cols=156 rows=50 cell_width_px=0 cell_height_px=0
+2026-08-05T21:00:28.338518Z  INFO herdr::server::headless: client resize client_id=2 cols=156 rows=71 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:00.197239Z  INFO herdr::server::headless: client resize client_id=2 cols=164 rows=73 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:00.298496Z  INFO herdr::server::headless: client resize client_id=2 cols=212 rows=77 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:00.400628Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=78 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:00.501587Z  INFO herdr::server::headless: client resize client_id=2 cols=226 rows=78 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:00.603528Z  INFO herdr::server::headless: client resize client_id=2 cols=243 rows=79 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:00.705983Z  INFO herdr::server::headless: client resize client_id=2 cols=249 rows=79 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:00.808817Z  INFO herdr::server::headless: client resize client_id=2 cols=259 rows=78 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:00.911816Z  INFO herdr::server::headless: client resize client_id=2 cols=260 rows=78 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:01.019001Z  INFO herdr::server::headless: client resize client_id=2 cols=261 rows=79 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:01.119144Z  INFO herdr::server::headless: client resize client_id=2 cols=263 rows=79 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:01.226958Z  INFO herdr::server::headless: client resize client_id=2 cols=264 rows=79 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:03.811844Z  INFO herdr::server::headless: client resize client_id=2 cols=265 rows=79 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:03.912600Z  INFO herdr::server::headless: client resize client_id=2 cols=277 rows=79 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:08.047601Z  INFO herdr::server::headless: client resize client_id=2 cols=281 rows=79 cell_width_px=0 cell_height_px=0
+2026-08-05T21:48:08.148905Z  INFO herdr::server::headless: client resize client_id=2 cols=282 rows=79 cell_width_px=0 cell_height_px=0
+2026-08-05T21:52:06.243074Z  INFO herdr::server::headless: client detach requested via keybind client_id=2
+2026-08-05T21:52:06.250994Z  INFO herdr::server::headless: client disconnected client_id=2
+2026-08-05T21:52:10.080069Z  INFO herdr::server::headless: client connected client_id=4 cols=282 rows=79 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-05T21:52:23.012690Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-08-05T21:52:23.032507Z  INFO herdr::pane: pane session terminated pane=3 pid=24462 signal=Hangup
+2026-08-05T21:52:23.033260Z  WARN herdr::app::actions: PaneDied for unknown pane pane=3
+2026-08-05T21:52:24.391135Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-08-05T21:52:24.937393Z  INFO herdr::pane: pane session terminated pane=2 pid=24461 signal=Kill
+2026-08-05T21:52:24.937679Z  WARN herdr::app::actions: PaneDied for unknown pane pane=2
+2026-08-05T21:52:29.320651Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-05T21:52:29.476158Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-05T21:52:29.926130Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t3"
+2026-08-05T21:52:33.532958Z  INFO herdr::logging: workspace closed event="workspace.close" subsystem="workspace" outcome="ok" workspace_id="w6"
+2026-08-05T21:52:33.534665Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
+2026-08-05T21:52:33.554784Z  INFO herdr::pane: pane session terminated pane=1 pid=24377 signal=Hangup
+2026-08-05T21:52:33.555241Z  WARN herdr::app::actions: PaneDied for unknown pane pane=1
+2026-08-05T21:52:33.555416Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=78 cols=256 scrollback_limit_bytes=10000000
+2026-08-05T21:52:33.562147Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=28598
+2026-08-05T21:52:33.562585Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w7" pane_id=4
+2026-08-05T21:52:33.562598Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w7"
+2026-08-05T21:52:33.562669Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w7" tab_id="w7:t1"
+2026-08-05T21:52:38.576354Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-08-05T22:02:30.128490Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-05T22:02:59.725498Z  INFO herdr::app::actions: copied selection to clipboard
+2026-08-05T22:03:16.807634Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-05T22:03:33.269310Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]

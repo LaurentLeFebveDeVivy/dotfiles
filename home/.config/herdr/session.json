@@ -2,72 +2,34 @@
   "version": 3,
   "workspaces": [
     {
-      "id": "w6",
+      "id": "w7",
       "custom_name": null,
-      "identity_cwd": "/Users/laurentlefebvedevivy/projects/dotfiles",
+      "identity_cwd": "/Users/laurentlefebvedevivy",
       "public_pane_numbers": {
-        "3": 10,
-        "1": 6,
-        "2": 9
+        "4": 1
       },
-      "next_public_pane_number": 11,
+      "next_public_pane_number": 2,
       "public_tab_numbers": [
-        3,
-        5,
-        6
+        1
       ],
-      "next_public_tab_number": 7,
+      "next_public_tab_number": 2,
       "tabs": [
         {
-          "custom_name": "dotfiles",
-          "layout": {
-            "Pane": 1
-          },
-          "panes": {
-            "1": {
-              "cwd": "/Users/laurentlefebvedevivy/projects/dotfiles"
-            }
-          },
-          "zoomed": false,
-          "focused": 1,
-          "root_pane": 1
-        },
-        {
           "custom_name": null,
           "layout": {
-            "Pane": 2
+            "Pane": 4
           },
           "panes": {
-            "2": {
-              "cwd": "/Users/laurentlefebvedevivy/projects/dotfiles",
-              "agent_session": {
-                "source": "herdr:claude",
-                "agent": "claude",
-                "kind": "id",
-                "value": "ac33256c-58e0-4f23-a801-e4474b0ceaf6"
-              }
+            "4": {
+              "cwd": "/Users/laurentlefebvedevivy"
             }
           },
           "zoomed": false,
-          "focused": 2,
-          "root_pane": 2
-        },
-        {
-          "custom_name": null,
-          "layout": {
-            "Pane": 3
-          },
-          "panes": {
-            "3": {
-              "cwd": "/Users/laurentlefebvedevivy/projects/dotfiles"
-            }
-          },
-          "zoomed": false,
-          "focused": 3,
-          "root_pane": 3
+          "focused": 4,
+          "root_pane": 4
         }
       ],
-      "active_tab": 2
+      "active_tab": 0
     }
   ],
   "active": 0,
