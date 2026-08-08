@@ -22,3 +22,8 @@ vim.keymap.set('x', '<C-S-Right>', 'w', { desc = 'Extend selection word right' }
 vim.keymap.set('x', '<C-S-Left>', 'b', { desc = 'Extend selection word left' })
 vim.keymap.set('x', '<C-S-Down>', '<Down>0', { desc = 'Extend selection to start of next line' })
 vim.keymap.set('x', '<C-S-Up>', '<Up>0', { desc = 'Extend selection to start of previous line' })
+
+-- Ctrl+F to search, like Ctrl+F in VSCode (overrides the default page-down)
+vim.keymap.set('n', '<C-f>', '/', { desc = 'Search in file' })
+vim.keymap.set('i', '<C-f>', '<Esc>/', { desc = 'Search in file' })
+vim.keymap.set('v', '<C-f>', '<Esc>/', { desc = 'Search in file' })

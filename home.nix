@@ -1,7 +1,11 @@
-{ config, pkgs, user, ... }:
+{ config, lib, pkgs, user, ... }:
 
 let
   dotfiles = "${config.home.homeDirectory}/.dotfiles";
+  skillslibDir = "${config.home.homeDirectory}/projects/skillslib";
+  # HTTPS, not SSH: the repo is public, and this clone runs during activation
+  # on possibly-brand-new machines that don't have a GitHub SSH key set up yet.
+  skillslibRemote = "https://github.com/LaurentLeFebveDeVivy/skillslib.git";
 in
 
 {
@@ -16,12 +20,30 @@ in
     jq        # json on the command line
     lazygit
     neovim
+    go            # golang 1.26
+    postgresql_16 # psql client, matches server v16
+    uv            # python package/project manager
     # the font everything renders in
     nerd-fonts.hack
   ];
   fonts.fontconfig.enable = true;
   home.sessionVariables.EDITOR = "nvim";
-  home.sessionPath = [ "${dotfiles}/home/bin" ];
+  home.sessionPath = [ "${dotfiles}/home/bin" "${skillslibDir}/bin" ];
+
+  # Bootstraps ~/projects/skillslib on machines that don't have it yet, and
+  # keeps it current on every rebuild. Never aborts the rebuild: a failed
+  # clone/pull (offline, remote not set up yet, diverged history) just warns
+  # and leaves whatever checkout is already on disk in place.
+  home.activation.skillslib = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+    GIT="${pkgs.git}/bin/git"
+    if [ -d "${skillslibDir}/.git" ]; then
+      $DRY_RUN_CMD "$GIT" -C "${skillslibDir}" pull --ff-only \
+        || echo "skillslib: pull failed (offline, or local changes?) - leaving existing checkout as-is" >&2
+    else
+      $DRY_RUN_CMD "$GIT" clone "${skillslibRemote}" "${skillslibDir}" \
+        || echo "skillslib: clone failed (offline?) - will retry next rebuild" >&2
+    fi
+  '';
 
   programs.zsh = {
     enable = true;
