@@ -41,6 +41,7 @@
       "wezterm"
       "claude-code"
       "openwhispr"
+      "docker-desktop"
     ];
   };
 }

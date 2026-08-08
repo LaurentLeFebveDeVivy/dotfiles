@@ -37,6 +37,11 @@ in
   home.activation.skillslib = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
     GIT="${pkgs.git}/bin/git"
     if [ -d "${skillslibDir}/.git" ]; then
+      # Force the remote to the canonical HTTPS URL every run: activation
+      # scripts have no ssh binary on PATH, so a clone/remote that drifted
+      # to an SSH URL (e.g. from a manual `git clone git@...` done outside
+      # this hook) would otherwise fail here with "cannot run ssh".
+      $DRY_RUN_CMD "$GIT" -C "${skillslibDir}" remote set-url origin "${skillslibRemote}"
       $DRY_RUN_CMD "$GIT" -C "${skillslibDir}" pull --ff-only \
         || echo "skillslib: pull failed (offline, or local changes?) - leaving existing checkout as-is" >&2
     else
