@@ -40,6 +40,7 @@
     casks = [
       "wezterm"
       "claude-code"
+      "antigravity-cli"  # Google Antigravity TUI agent, installs `agy`
       "openwhispr"
       "docker-desktop"
     ];

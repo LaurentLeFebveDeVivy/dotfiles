@@ -23,6 +23,7 @@ in
     go            # golang 1.26
     postgresql_16 # psql client, matches server v16
     uv            # python package/project manager
+    tree-sitter   # CLI required by nvim-treesitter (main branch) to build parsers
     # the font everything renders in
     nerd-fonts.hack
   ];
@@ -78,6 +79,17 @@ in
         error_symbol = "[❯](red)";
       };
       cmd_duration.format = "[$duration]($style) ";
+    };
+  };
+
+  # Voice dictation for every agent (claude, agy, ...): start OpenWhispr at login.
+  # `open -a` exits right away and is a no-op if the app is already running,
+  # so no KeepAlive. Mic + Accessibility permissions are granted once by hand.
+  launchd.agents.openwhispr = {
+    enable = true;
+    config = {
+      ProgramArguments = [ "/usr/bin/open" "-a" "OpenWhispr" ];
+      RunAtLoad = true;
     };
   };
 

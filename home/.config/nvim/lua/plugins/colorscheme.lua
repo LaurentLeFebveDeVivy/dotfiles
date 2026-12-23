@@ -12,12 +12,16 @@ return {
   },
   {
     'nvim-treesitter/nvim-treesitter',
-    branch = 'master',
+    branch = 'main',
+    lazy = false,
     build = ':TSUpdate',
-    opts = {
-      ensure_installed = { 'lua', 'vim', 'vimdoc', 'bash', 'markdown', 'query' },
-      highlight = { enable = true },
-    },
-    config = function(_, opts) require('nvim-treesitter.configs').setup(opts) end,
+    config = function()
+      local parsers = { 'lua', 'vim', 'vimdoc', 'bash', 'markdown', 'markdown_inline', 'query' }
+      require('nvim-treesitter').install(parsers)
+      vim.api.nvim_create_autocmd('FileType', {
+        pattern = parsers,
+        callback = function() vim.treesitter.start() end,
+      })
+    end,
   },
 }
