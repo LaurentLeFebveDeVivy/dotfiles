@@ -1,0 +1,4 @@
+# herdr writes its runtime state (logs, sockets, session, release notes,
+# plugin lock) next to its config; only config.toml is actual configuration.
+home/.config/herdr/*
+!home/.config/herdr/config.toml
