@@ -21,6 +21,7 @@ in
     lazygit
     neovim
     go            # golang 1.26
+    nodejs        # node + npm, current LTS of the pinned nixpkgs (24.x)
     postgresql_16 # psql client, matches server v16
     uv            # python package/project manager
     tree-sitter   # CLI required by nvim-treesitter (main branch) to build parsers

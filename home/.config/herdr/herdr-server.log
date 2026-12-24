@@ -4982,3 +4982,105 @@
 2026-12-23T23:56:02.653286Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t2"
 2026-12-23T23:56:07.661989Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
 2026-12-23T23:59:15.300951Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t4"
+2026-12-23T23:59:20.307740Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T00:25:40.203576Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-12-24T00:25:40.204064Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-12-24T00:25:40.204094Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-12-24T00:43:03.425210Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t3"
+2026-12-24T00:43:12.130204Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T00:43:20.025360Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-12-24T00:46:58.315897Z  INFO herdr::server::headless: client resize client_id=2 cols=102 rows=33 cell_width_px=0 cell_height_px=0
+2026-12-24T00:59:59.838975Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-12-24T00:59:59.839506Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-12-24T00:59:59.839543Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-12-24T01:01:48.992853Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t2"
+2026-12-24T01:01:54.004155Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T01:29:59.828108Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-12-24T01:29:59.828916Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-12-24T01:29:59.828928Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-12-24T09:30:08.369724Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-12-24T09:30:08.371391Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-12-24T09:30:08.371428Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-12-24T14:15:38.033327Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-12-24T14:15:38.034410Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-12-24T14:15:38.034445Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-12-24T14:20:27.328341Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t3"
+2026-12-24T14:20:32.339867Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T14:20:32.796513Z  INFO herdr::server::headless: client resize client_id=2 cols=125 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:34.345482Z  INFO herdr::server::headless: client resize client_id=2 cols=125 rows=82 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:34.549178Z  INFO herdr::server::headless: client resize client_id=2 cols=125 rows=83 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:34.654241Z  INFO herdr::server::headless: client resize client_id=2 cols=125 rows=92 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:34.759560Z  INFO herdr::server::headless: client resize client_id=2 cols=125 rows=95 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:34.863926Z  INFO herdr::server::headless: client resize client_id=2 cols=125 rows=100 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:34.964771Z  INFO herdr::server::headless: client resize client_id=2 cols=125 rows=105 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:35.175024Z  INFO herdr::server::headless: client resize client_id=2 cols=125 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:36.931703Z  INFO herdr::server::headless: client resize client_id=2 cols=140 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:37.036770Z  INFO herdr::server::headless: client resize client_id=2 cols=161 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:37.140349Z  INFO herdr::server::headless: client resize client_id=2 cols=164 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:37.345314Z  INFO herdr::server::headless: client resize client_id=2 cols=165 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:37.445807Z  INFO herdr::server::headless: client resize client_id=2 cols=166 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:37.547164Z  INFO herdr::server::headless: client resize client_id=2 cols=167 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:37.652282Z  INFO herdr::server::headless: client resize client_id=2 cols=168 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:37.964365Z  INFO herdr::server::headless: client resize client_id=2 cols=169 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:44.277624Z  INFO herdr::server::headless: client resize client_id=2 cols=158 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:44.408907Z  INFO herdr::server::headless: client resize client_id=2 cols=124 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:44.487889Z  INFO herdr::server::headless: client resize client_id=2 cols=120 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:44.691112Z  INFO herdr::server::headless: client resize client_id=2 cols=122 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:44.791875Z  INFO herdr::server::headless: client resize client_id=2 cols=128 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:46.035005Z  INFO herdr::server::headless: client resize client_id=2 cols=129 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:46.168108Z  INFO herdr::server::headless: client resize client_id=2 cols=136 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:46.320987Z  INFO herdr::server::headless: client resize client_id=2 cols=137 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:46.429237Z  INFO herdr::server::headless: client resize client_id=2 cols=136 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:46.523314Z  INFO herdr::server::headless: client resize client_id=2 cols=131 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:46.627363Z  INFO herdr::server::headless: client resize client_id=2 cols=123 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:46.939240Z  INFO herdr::server::headless: client resize client_id=2 cols=124 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:52.822220Z  INFO herdr::server::headless: client resize client_id=2 cols=128 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:52.926932Z  INFO herdr::server::headless: client resize client_id=2 cols=132 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:53.029802Z  INFO herdr::server::headless: client resize client_id=2 cols=133 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:53.235180Z  INFO herdr::server::headless: client resize client_id=2 cols=134 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:53.338968Z  INFO herdr::server::headless: client resize client_id=2 cols=136 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:53.441718Z  INFO herdr::server::headless: client resize client_id=2 cols=137 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:53.644171Z  INFO herdr::server::headless: client resize client_id=2 cols=138 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:53.745063Z  INFO herdr::server::headless: client resize client_id=2 cols=140 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:53.951137Z  INFO herdr::server::headless: client resize client_id=2 cols=141 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:54.367023Z  INFO herdr::server::headless: client resize client_id=2 cols=142 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:54.885137Z  INFO herdr::server::headless: client resize client_id=2 cols=141 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:54.990208Z  INFO herdr::server::headless: client resize client_id=2 cols=140 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:55.091016Z  INFO herdr::server::headless: client resize client_id=2 cols=137 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:55.198488Z  INFO herdr::server::headless: client resize client_id=2 cols=135 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:55.820133Z  INFO herdr::server::headless: client resize client_id=2 cols=145 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:56.345792Z  INFO herdr::server::headless: client resize client_id=2 cols=144 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:56.450951Z  INFO herdr::server::headless: client resize client_id=2 cols=143 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:20:56.763231Z  INFO herdr::server::headless: client resize client_id=2 cols=142 rows=81 cell_width_px=0 cell_height_px=0
+2026-12-24T14:31:45.330768Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t4"
+2026-12-24T14:31:50.338551Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T14:34:06.151222Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t3"
+2026-12-24T14:34:11.163136Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T14:35:50.887411Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=5 rows=80 cols=116 scrollback_limit_bytes=10000000
+2026-12-24T14:35:50.898984Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=5 pid=75205
+2026-12-24T14:35:50.899495Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t6"
+2026-12-24T14:35:50.899574Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t6"
+2026-12-24T14:35:55.906533Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T14:36:03.591319Z  INFO herdr::pane: agent changed pane=5 previous_agent=None agent=Some(Claude) process=claude pgid=Some(75420)
+2026-12-24T14:36:09.053508Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T14:36:29.970356Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t3"
+2026-12-24T14:36:32.642195Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t6"
+2026-12-24T14:36:37.648108Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T14:38:19.338907Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t4"
+2026-12-24T14:38:24.351865Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T14:42:18.556027Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t3"
+2026-12-24T14:42:23.558851Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T14:42:39.667595Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t2"
+2026-12-24T14:42:43.911826Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-12-24T14:42:44.673650Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T14:43:59.475264Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t3"
+2026-12-24T14:44:04.485256Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T14:44:39.712769Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t2"
+2026-12-24T14:44:44.720468Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T14:44:45.939812Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t6"
+2026-12-24T14:44:50.945080Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1
+2026-12-24T14:44:59.414468Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=6 rows=80 cols=116 scrollback_limit_bytes=10000000
+2026-12-24T14:44:59.423289Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=6 pid=81216
+2026-12-24T14:44:59.423668Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t7"
+2026-12-24T14:44:59.423843Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t7"
+2026-12-24T14:45:04.429507Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/laurentlefebvedevivy/.config/herdr/session.json workspaces=1

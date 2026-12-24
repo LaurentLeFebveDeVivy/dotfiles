@@ -37,7 +37,7 @@ flowchart TD
     sys --> defaults["macOS defaults<br/>dark mode, key repeat, Dock, Finder, trackpad"]
     sys --> brew["Homebrew<br/>brews + casks, cleanup = zap"]
 
-    hm --> pkgs["Nix packages<br/>ripgrep, neovim, go, uv, ..."]
+    hm --> pkgs["Nix packages<br/>ripgrep, neovim, go, nodejs, uv, ..."]
     hm --> shell["zsh + starship"]
     hm --> agent["launchd agent<br/>OpenWhispr at login"]
     hm --> skills["activation hook<br/>clone/pull ~/projects/skillslib"]
@@ -96,6 +96,7 @@ Installed from nixpkgs into the user profile, at the exact versions pinned in `f
 | `lazygit` | Terminal UI for git: staging, committing, branching, rebasing. |
 | `neovim` | The editor. Configuration lives in `home/.config/nvim`. |
 | `go` | The Go toolchain. |
+| `nodejs` | Node.js and npm, tracking the LTS release of the pinned nixpkgs (currently 24.x). |
 | `postgresql_16` | PostgreSQL 16 client tools (`psql`, `pg_dump`, ...), matching the server version I use. |
 | `uv` | Fast Python package and project manager; also manages Python versions. |
 | `tree-sitter` | Tree-sitter CLI, needed by nvim-treesitter to compile language parsers. |
